@@ -12,8 +12,6 @@ Unlike a conventional expense tracker with a chatbot added on top, Oqita treats 
 🔌 **MCP endpoint:** https://oqita-mcp.onrender.com/mcp  
 ▶️ **youtube video:** https://youtu.be/BLz-evaZ7xg
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/ashish96300-finora-ai-first-personal-finance-manager-cgaktp?v=96cd363d04b0c62f85235b801de5aa41)](https://m8ven.ai/mcp/ashish96300-finora-ai-first-personal-finance-manager-cgaktp?s=readme)
-
 [![M8ven Score](https://m8ven.ai/badge/mcp/ashish96300-finora-ai-first-personal-finance-manager-cgaktp)](https://m8ven.ai/mcp/ashish96300-finora-ai-first-personal-finance-manager-cgaktp?s=readme)
 
 ---
